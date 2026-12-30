@@ -1,0 +1,31 @@
+{
+  "theme": "谁叫醒了这条街？",
+  "output": {"width": 1080, "height": 1920, "fps": 24, "frames": 576},
+  "assets": {
+    "motion": "Fengmen.mp4",
+    "market": "assets/market.wav",
+    "birds": "assets/birds.wav",
+    "stall": "assets/stall.wav",
+    "bell": "assets/bell.wav"
+  },
+  "video": [
+    {"id":"U01","asset":"motion","in":0,"out":96,"at":0,"purpose":"开市 · 卷帘门升起，街口出题"},
+    {"id":"U02","asset":"motion","in":96,"out":168,"at":96,"purpose":"菜摊 · 水珠落到青菜上"},
+    {"id":"U03","asset":"motion","in":168,"out":228,"at":168,"purpose":"铜指甲 · 鸡头米破壳"},
+    {"id":"U03","asset":"motion","in":228,"out":288,"at":228,"purpose":"落碗 · 两声轻响"},
+    {"id":"U04","asset":"motion","in":288,"out":384,"at":288,"purpose":"早饭 · 泡泡馄饨起雾"},
+    {"id":"U05","asset":"motion","in":384,"out":456,"at":384,"purpose":"相逢 · 红衣街坊，车铃先入"},
+    {"id":"U06","asset":"motion","in":456,"out":576,"at":456,"purpose":"重回街口 · 人声渐满"}
+  ],
+  "audio": [
+    {"asset":"market","track":"A1","in":0,"out":576,"at":0},
+    {"asset":"stall","track":"A2","in":0,"out":48,"at":0},
+    {"asset":"stall","track":"A2","in":68,"out":143,"at":90},
+    {"asset":"stall","track":"A2","in":144,"out":194,"at":173},
+    {"asset":"stall","track":"A2","in":204,"out":272,"at":230},
+    {"asset":"birds","track":"A3","in":0,"out":90,"at":0},
+    {"asset":"bell","track":"A3","in":0,"out":96,"at":288},
+    {"asset":"bell","track":"A3","in":96,"out":156,"at":384},
+    {"asset":"bell","track":"A3","in":160,"out":240,"at":445}
+  ]
+}

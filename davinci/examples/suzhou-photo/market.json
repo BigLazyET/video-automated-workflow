@@ -1,0 +1,30 @@
+{
+  "theme": "谁叫醒了这条街？",
+  "output": {"width": 1080, "height": 1920, "fps": 24, "frames": 576},
+  "assets": {
+    "motion": "PhotoEssay.mp4",
+    "market": "../fengmen/assets/market.wav",
+    "birds": "../fengmen/assets/birds.wav",
+    "stall": "../fengmen/assets/stall.wav",
+    "bell": "../fengmen/assets/bell.wav"
+  },
+  "video": [
+    {"id":"U01","asset":"motion","in":0,"out":86,"at":0,"purpose":"山塘街 · 灯笼和泊船"},
+    {"id":"U02","asset":"motion","in":86,"out":127,"at":86,"purpose":"山塘街 · 从水面切向行船"},
+    {"id":"U03","asset":"motion","in":127,"out":187,"at":127,"purpose":"树影下的骑车人"},
+    {"id":"U04","asset":"motion","in":187,"out":244,"at":187,"purpose":"常熟 · 街边小店"},
+    {"id":"U05","asset":"motion","in":244,"out":294,"at":244,"purpose":"斗笠下的摊主"},
+    {"id":"U05","asset":"motion","in":294,"out":332,"at":294,"purpose":"叶子衬着葡萄"},
+    {"id":"U06","asset":"motion","in":332,"out":390,"at":332,"purpose":"沿桂花糕招牌走进巷子"},
+    {"id":"U07","asset":"motion","in":390,"out":462,"at":390,"purpose":"糕盘上的手"},
+    {"id":"U07","asset":"motion","in":462,"out":576,"at":462,"purpose":"拉开看见围在车边的人"}
+  ],
+  "audio": [
+    {"asset":"market","track":"A1","in":0,"out":576,"at":0},
+    {"asset":"birds","track":"A2","in":0,"out":90,"at":0},
+    {"asset":"bell","track":"A2","in":160,"out":240,"at":115},
+    {"asset":"stall","track":"A3","in":0,"out":48,"at":182},
+    {"asset":"bell","track":"A2","in":96,"out":156,"at":274},
+    {"asset":"stall","track":"A3","in":144,"out":194,"at":388}
+  ]
+}

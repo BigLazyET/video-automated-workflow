@@ -1,0 +1,49 @@
+{
+  "example_only": true,
+  "theme": "谁叫醒了这条街？",
+  "output": {"width": 1080, "height": 1920, "fps": 24, "frames": 720},
+  "assets": {
+    "door": "01_卷帘门.mov",
+    "quiet": "02_空街.mov",
+    "fire": "03_点火.mov",
+    "dough": "04_摔面.mov",
+    "knife": "05_切菜.mov",
+    "steam": "06_揭笼.mov",
+    "vendor": "07_摊主招呼.mov",
+    "bag": "08_递袋.mov",
+    "bike": "09_骑车离开.mov",
+    "busy": "10_街道人流.mov",
+    "ambience": "11_街道底声.wav",
+    "music": "12_提供的配乐.wav"
+  },
+  "video": [
+    {"id": "s01", "asset": "door",   "in": 96,  "out": 144, "at": 0,   "purpose": "从门刚抬起的动作切入，用金属声开场"},
+    {"id": "s02", "asset": "quiet",  "in": 24,  "out": 96,  "at": 48,  "purpose": "交代地点，给片名留白"},
+    {"id": "s03", "asset": "fire",   "in": 12,  "out": 60,  "at": 120, "purpose": "点火带动节奏加速"},
+    {"id": "s04", "asset": "dough",  "in": 36,  "out": 72,  "at": 168, "purpose": "摔面的落点接上火声"},
+    {"id": "s05", "asset": "knife",  "in": 72,  "out": 108, "at": 204, "purpose": "刀落案板接摔面声"},
+    {"id": "s06", "asset": "steam",  "in": 48,  "out": 120, "at": 240, "purpose": "蒸汽漫过画面，留出听见招呼的时间"},
+    {"id": "s07", "asset": "vendor", "in": 72,  "out": 168, "at": 312, "purpose": "让观众看到刚才说话的人"},
+    {"id": "s08", "asset": "bag",    "in": 0,   "out": 72,  "at": 408, "purpose": "从摊主切到接过早餐的手"},
+    {"id": "s09", "asset": "bike",   "in": 120, "out": 228, "at": 480, "purpose": "跟随顾客离开，视野逐渐展开"},
+    {"id": "s10", "asset": "busy",   "in": 48,  "out": 180, "at": 588, "purpose": "同机位回到已经热闹的街道"}
+  ],
+  "audio": [
+    {"track": "A1", "asset": "vendor",   "in": 60, "out": 168, "at": 300},
+    {"track": "A2", "asset": "door",     "in": 96, "out": 144, "at": 0},
+    {"track": "A2", "asset": "fire",     "in": 12, "out": 60,  "at": 120},
+    {"track": "A2", "asset": "dough",    "in": 36, "out": 72,  "at": 168},
+    {"track": "A2", "asset": "knife",    "in": 72, "out": 108, "at": 204},
+    {"track": "A2", "asset": "steam",    "in": 48, "out": 120, "at": 240},
+    {"track": "A2", "asset": "bag",      "in": 0,  "out": 72,  "at": 408},
+    {"track": "A2", "asset": "busy",     "in": 132,"out": 180, "at": 672},
+    {"track": "A3", "asset": "ambience", "in": 0,  "out": 720, "at": 0},
+    {"track": "A4", "asset": "music",    "in": 0,  "out": 552, "at": 120}
+  ],
+  "effects": [
+    {"shot": "s02", "type": "title", "text": "谁叫醒了这条街？", "range": [54, 114], "fade_frames": 6},
+    {"shot": "s06", "type": "push_in", "range": [240, 312], "scale": [1.0, 1.04]}
+  ],
+  "mix": {"duck_music_under": "A1", "music_fade_out": [648, 672]},
+  "subtitles": {"source": "A1", "language": "zh-Hans", "mode": "verbatim"}
+}

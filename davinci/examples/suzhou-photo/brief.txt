@@ -1,0 +1,8 @@
+谁叫醒了这条街？
+[visual:houseboat,bridge]山塘街的船泊在桥边。
+[visual:waterways,river]小船驶进河巷。
+[visual:road,car]车铃划过树荫。
+[visual:storefront]有人在老店窗口停下。
+[visual:fruit,grape]斗笠下面是满车的葡萄。
+[visual:osmanthus_cake]巷口挂着桂花糕的招牌。
+[visual:rice_cake_vendor]卖糕的手边围着买糕的人。

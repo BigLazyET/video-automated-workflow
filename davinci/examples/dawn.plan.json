@@ -1,0 +1,23 @@
+{
+  "theme": "夜潮过后",
+  "output": {"width": 1080, "height": 1920, "fps": 24, "frames": 132},
+  "assets": {
+    "night": "../output/sources/night.mp4",
+    "dawn": "../output/sources/dawn.mp4",
+    "tide": "../output/sources/tide.wav",
+    "birds": "../output/sources/birds.wav"
+  },
+  "video": [
+    {"track": "V1", "asset": "night", "in": 4, "out": 58, "at": 0},
+    {"track": "V1", "asset": "dawn", "in": 2, "out": 80, "at": 54},
+    {"track": "V2", "asset": "dawn", "in": 2, "out": 32, "at": 54, "zoom": 2.2}
+  ],
+  "audio": [
+    {"track": "A1", "asset": "tide", "in": 6, "out": 138, "at": 0},
+    {"track": "A2", "asset": "birds", "in": 0, "out": 78, "at": 54}
+  ],
+  "subtitles": [
+    {"start": 6, "end": 48, "text": "夜潮退去"},
+    {"start": 60, "end": 126, "text": "第一束光越过山脊"}
+  ]
+}
